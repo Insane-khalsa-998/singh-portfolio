@@ -1,0 +1,32 @@
+{
+  "name": "portfolio-v2",
+  "version": "2.0.0",
+  "description": "Modern Portfolio Website - Version 2.0",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "serve": "python -m http.server 8000",
+    "build": "echo 'Static site - no build required'",
+    "preview": "python -m http.server 4000"
+  },
+  "keywords": [
+    "portfolio",
+    "cybersecurity",
+    "developer",
+    "responsive",
+    "modern"
+  ],
+  "author": "Manpreet Singh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Insane-khalsa-998/portfolio-v2"
+  },
+  "homepage": "https://insane-khalsa-998.github.io",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
