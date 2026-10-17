@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://singh-portfoli09.netlify.app/sitemap.xml

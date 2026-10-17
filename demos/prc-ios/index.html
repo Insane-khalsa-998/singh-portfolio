@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" /><meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="PRC" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>PRC</title>
+
+    <!-- PWA identity + install assets. The startup images cover the instant
+         before any HTML parses, on both orientations and both Pro Max sizes. -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link
+      rel="apple-touch-startup-image"
+      href="./splash-2868x1290.png"
+      media="(orientation: landscape) and (device-width: 956px) and (device-height: 440px), (orientation: landscape) and (device-width: 852px) and (device-height: 393px)"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      href="./splash-1290x2868.png"
+      media="(orientation: portrait) and (device-width: 440px) and (device-height: 956px), (orientation: portrait) and (device-width: 430px) and (device-height: 932px)"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      href="./splash-2556x1179.png"
+      media="(orientation: landscape) and (device-width: 932px) and (device-height: 430px)"
+    />
+    <link
+      rel="apple-touch-startup-image"
+      href="./splash-1179x2556.png"
+      media="(orientation: portrait) and (device-width: 430px) and (device-height: 932px)"
+    />
+
+    <!-- Offline iOS bundle uses the system font; no network font requests. -->
+    <style>#splash{z-index:9999;background:#050507;flex-direction:column;justify-content:center;align-items:center;gap:26px;transition:opacity .34s;display:flex;position:fixed;inset:0}html[data-app-ready=true] #splash{opacity:0;pointer-events:none}#splash{animation:2.6s linear sp-hold}@keyframes sp-hold{0%{opacity:1}to{opacity:1}}.sp-mark{width:min(44vmin,232px);height:min(44vmin,232px);box-shadow:0 0 0 1.5px rgb(var(--sp-hi) / .28), 0 18px 50px -12px rgb(var(--sp-mid) / .6), 0 0 44px -6px rgb(var(--sp-mid) / .4);background:#0b0b10;border-radius:31%;position:relative;overflow:hidden}.sp-fill{transform-origin:50% 100%;background:linear-gradient(180deg, var(--sp-crest) 0%, var(--sp-hi) 10%, var(--sp-mid) 46%, var(--sp-lo) 100%);animation:sp-fill var(--sp-fill-ms,2s) cubic-bezier(.22, .9, .3, 1) forwards;position:absolute;inset:0;transform:scaleY(0)}.sp-fill:after{content:"";background:radial-gradient(72% 46% at 50% 104%, rgb(var(--sp-hi) / .5), transparent 70%), linear-gradient(180deg, transparent 42%, #00000038);position:absolute;inset:0}.sp-swell{background:radial-gradient(closest-side, rgb(var(--sp-hi) / .5), rgb(var(--sp-mid) / .05));height:30%;animation:sp-rise-swell var(--sp-fill-ms,2s) cubic-bezier(.22, .9, .3, 1) forwards;border-radius:50%;position:absolute;left:-45%;right:-45%;transform:translateY(-50%)}.sp-swell:before{content:"";background:radial-gradient(closest-side, rgb(var(--sp-crest) / .5), transparent 70%);border-radius:50%;animation:3.4s ease-in-out infinite sp-wave-slow;position:absolute;inset:0}.sp-bubbles{animation:sp-rise var(--sp-fill-ms,2s) cubic-bezier(.22, .9, .3, 1) forwards;position:absolute;inset:0;overflow:hidden}.sp-bubbles>i{background:radial-gradient(circle at 34% 30%, #fff, rgb(var(--sp-crest) / .25));border-radius:50%;width:5px;height:5px;animation:2.9s linear infinite sp-bubble;position:absolute;bottom:6%}.sp-bubbles>i:first-child{animation-delay:-.4s;left:22%}.sp-bubbles>i:nth-child(2){width:3px;height:3px;animation-duration:3.6s;animation-delay:-1.7s;left:46%}.sp-bubbles>i:nth-child(3){width:4px;height:4px;animation-duration:3.2s;animation-delay:-2.4s;left:66%}.sp-bubbles>i:nth-child(4){width:3px;height:3px;animation-duration:4.1s;animation-delay:-.9s;left:82%}.sp-crest{background:radial-gradient(closest-side, rgb(var(--sp-hi) / .85), rgb(var(--sp-mid) / .08));height:34%;animation:sp-rise var(--sp-fill-ms,2s) cubic-bezier(.22, .9, .3, 1) forwards;border-radius:50%;position:absolute;left:-35%;right:-35%;transform:translateY(-50%)}.sp-crest:before{content:"";background:radial-gradient(closest-side, rgb(var(--sp-crest) / .9), transparent 72%);border-radius:50%;animation:2.4s ease-in-out infinite sp-wave;position:absolute;inset:0}.sp-sheen{border-radius:inherit;background:radial-gradient(70% 42% at 24% 0,#ffffff24,#0000 70%),linear-gradient(#0000 60%,#0003);position:absolute;inset:0}.sp-word{color:#fff;letter-spacing:.3em;text-indent:.3em;text-shadow:0 0 34px rgb(var(--sp-mid) / .55), 0 2px 18px #0009;margin:0;font:800 clamp(21px,5.6vmin,30px)/1 -apple-system,BlinkMacSystemFont,SF Pro Display,system-ui,sans-serif;position:relative}.sp-meta{color:#ffffff61;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;align-items:center;gap:8px;font:600 9px/1 ui-monospace,SFMono-Regular,Menlo,monospace;display:flex;position:relative}.sp-sep{background:rgb(var(--sp-hi) / .9);border-radius:50%;width:3px;height:3px}.sp-progress{align-items:center;gap:10px;width:min(44vmin,232px);display:flex;position:relative}.sp-bar{background:#ffffff1a;border-radius:2px;flex:1;height:2px;position:relative;overflow:hidden}.sp-bar>i{background:linear-gradient(90deg, var(--sp-hi), var(--sp-mid));border-radius:2px;width:0;position:absolute;inset:0 auto 0 0}.sp-pct{text-align:right;min-width:4ch;color:rgb(var(--sp-hi) / .95);letter-spacing:.08em;font:600 9px/1 ui-monospace,SFMono-Regular,Menlo,monospace;position:relative}@keyframes sp-fill{0%{transform:scaleY(0)}to{transform:scaleY(1)}}@keyframes sp-rise{0%{top:100%}to{top:0%}}@keyframes sp-rise-swell{0%{top:106%}to{top:-7%}}@keyframes sp-bubble{0%{opacity:0;transform:translate(0,0)scale(.6)}12%{opacity:.85}78%{opacity:.6}to{opacity:0;transform:translate(6px,-300%)scale(1)}}@keyframes sp-wave{0%,to{transform:translate(-2%)rotate(-1.4deg)}50%{transform:translate(2%)rotate(1.8deg)}}@keyframes sp-wave-slow{0%,to{transform:translate(-3%)rotate(1.2deg)}50%{transform:translate(3%)rotate(-1.6deg)}}@media (prefers-reduced-motion:reduce){.sp-crest:before,.sp-swell:before,.sp-bubbles>i{animation:none}}</style>
+    <script type="module" crossorigin src="./assets/index-C1X6Avue.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DwSZnJeO.css">
+  </head>
+  <body>
+    <!-- Painted immediately, removed by revealApp() once the app has rendered.
+         Landscape only: index.html hides it outright in portrait, because the
+         dashboard is a landscape surface and a portrait splash would just be
+         something to sit through. -->
+    <div id="splash">
+      <div class="sp-mark">
+        <!-- Layered like the canvas renderer: front swell, back swell, crest,
+             bubbles, sheen. The crest and the bubble carrier are siblings of
+             the fill, not children: .sp-fill is scaleY'd, so anything inside it
+             would be squashed with the water instead of riding its surface. -->
+        <span class="sp-fill"></span>
+        <span class="sp-swell"></span>
+        <span class="sp-bubbles"><i></i><i></i><i></i><i></i></span>
+        <span class="sp-crest"></span>
+        <span class="sp-sheen"></span>
+      </div>
+      <p class="sp-word">PRC</p>
+      <div class="sp-meta">
+        <span>System monitor</span>
+        <i class="sp-sep"></i>
+        <span>Local only</span>
+      </div>
+      <div class="sp-progress">
+        <div class="sp-bar"><i data-splash-bar></i></div>
+        <span class="sp-pct" data-splash-pct>0%</span>
+      </div>
+    </div>
+
+    <div id="root"></div>
+
+    <script>
+      /* Splash boot. Runs before the module bundle, so it only touches the DOM
+         and CSS variables - no imports, no framework.
+
+         Responsibilities:
+           1. roll one of the tile palettes (sticky per session),
+           2. show the complete splash on every launch,
+           3. stamp the start time so revealApp() can hold the screen for a
+              minimum, and drive the progress read-out to match. */
+      (function () {
+        var root = document.documentElement;
+        var FILL_MS = 2000; /* the 0 -> 100 fill */
+
+        var PALETTES = [
+          { hi: '#2ff59a', mid: '#10c46e', lo: '#067446', crest: '#b9ffde' },
+          { hi: '#9658ff', mid: '#6c30e6', lo: '#3e1692', crest: '#d6baff' },
+          { hi: '#22c7ff', mid: '#0c96f0', lo: '#0856be', crest: '#beebff' },
+          { hi: '#ffb020', mid: '#ff9500', lo: '#b05c00', crest: '#ffe4a0' },
+        ];
+
+        root.style.setProperty('--sp-fill-ms', FILL_MS + 'ms');
+        var startedAt = Date.now();
+        root.setAttribute('data-splash-start', String(startedAt));
+
+        var KEY = 'prc.splash.palette';
+        var index = -1;
+        try {
+          index = Number(sessionStorage.getItem(KEY));
+        } catch (error) {
+          index = -1; /* private mode / storage disabled */
+        }
+        if (!(index >= 0 && index < PALETTES.length)) {
+          index = Math.floor(Math.random() * PALETTES.length);
+          try {
+            sessionStorage.setItem(KEY, String(index));
+          } catch (error) {
+            /* keep the random choice for this page only */
+          }
+        }
+        var palette = PALETTES[index];
+        root.style.setProperty('--sp-hi', palette.hi);
+        root.style.setProperty('--sp-mid', palette.mid);
+        root.style.setProperty('--sp-lo', palette.lo);
+        root.style.setProperty('--sp-crest', palette.crest);
+
+        /* Dense read-out: the bar and the counter track the same 0 -> 100 curve
+           the water is filling along. */
+        var bar = document.querySelector('[data-splash-bar]');
+        var pct = document.querySelector('[data-splash-pct]');
+        var timer = setInterval(function () {
+          var progress = Math.min(1, (Date.now() - startedAt) / FILL_MS);
+          var eased = 1 - Math.pow(1 - progress, 3);
+          if (bar) bar.style.width = (eased * 100).toFixed(1) + '%';
+          if (pct) pct.textContent = Math.round(eased * 100) + '%';
+          if (progress >= 1) clearInterval(timer);
+        }, 60);
+
+        /* Safety net: if the bundle never arrives, drop the splash anyway
+           rather than trapping the user on a loading screen forever. */
+        setTimeout(function () {
+          clearInterval(timer);
+          if (root.getAttribute('data-app-ready') !== 'true') {
+            root.setAttribute('data-app-ready', 'true');
+          }
+        }, 8000);
+      })();
+    </script>
+
+  </body>
+</html>
